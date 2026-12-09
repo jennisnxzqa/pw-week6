@@ -1,0 +1,26 @@
+{
+  "name": "pw-week6",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Week 6: structure, normalized response, service class and @step",
+  "scripts": {
+    "mock": "node mock/server.js",
+    "test": "playwright test",
+    "check:setup": "playwright test --grep @setup",
+    "test:pile": "playwright test tests/lab04-pile.spec.ts",
+    "test:lab4": "playwright test tests/lab04-structure.spec.ts",
+    "test:lab5": "playwright test tests/lab05-response.spec.ts",
+    "test:lab6": "playwright test tests/lab06-service.spec.ts",
+    "test:homework": "playwright test tests/homework.spec.ts",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
